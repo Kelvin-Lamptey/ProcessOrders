@@ -1,0 +1,95 @@
+[
+  {
+    "OrderId": "ORD-1001",
+    "CustomerName": "Alice Johnson",
+    "CustomerTier": "VIP",
+    "PromoCode": "",
+    "OrderDate": "2026-11-28",
+    "Items": [
+      { "ProductName": "Wireless Mouse", "Quantity": 2, "UnitPrice": 25.00 },
+      { "ProductName": "Mechanical Keyboard", "Quantity": 1, "UnitPrice": 89.50 }
+    ]
+  },
+  {
+    "OrderId": "ORD-1002",
+    "CustomerName": "Brian Smith",
+    "CustomerTier": "Standard",
+    "PromoCode": "SAVE20",
+    "OrderDate": "2026-11-28",
+    "Items": [
+      { "ProductName": "USB-C Hub", "Quantity": 5, "UnitPrice": 30.00 }
+    ]
+  },
+  {
+    "OrderId": "ORD-1003",
+    "CustomerName": "Carla Mendez",
+    "CustomerTier": "Standard",
+    "PromoCode": "",
+    "OrderDate": "2026-11-29",
+    "Items": [
+      { "ProductName": "27-inch Monitor", "Quantity": 1, "UnitPrice": 280.00 },
+      { "ProductName": "HDMI Cable", "Quantity": 2, "UnitPrice": 12.50 }
+    ]
+  },
+  {
+    "OrderId": "ORD-1004",
+    "CustomerName": "Alice Johnson",
+    "CustomerTier": "VIP",
+    "PromoCode": "SAVE20",
+    "OrderDate": "2026-11-30",
+    "Items": [
+      { "ProductName": "Webcam HD", "Quantity": 2, "UnitPrice": 60.00 },
+      { "ProductName": "Desk Lamp", "Quantity": 1, "UnitPrice": 35.00 }
+    ]
+  },
+  {
+    "OrderId": "ORD-1005",
+    "CustomerName": "David Okafor",
+    "CustomerTier": "Standard",
+    "PromoCode": "",
+    "OrderDate": "2026-11-30",
+    "Items": [
+      { "ProductName": "Notebook Pack", "Quantity": 6, "UnitPrice": 8.00 },
+      { "ProductName": "Wireless Mouse", "Quantity": 1, "UnitPrice": 25.00 }
+    ]
+  },
+  {
+    "OrderId": "ORD-1006",
+    "CustomerName": "",
+    "CustomerTier": "Standard",
+    "PromoCode": "",
+    "OrderDate": "2026-12-01",
+    "Items": [
+      { "ProductName": "Mouse Pad", "Quantity": 1, "UnitPrice": 15.00 }
+    ]
+  },
+  {
+    "OrderId": "ORD-1007",
+    "CustomerName": "Emma Chen",
+    "CustomerTier": "Standard",
+    "PromoCode": "",
+    "OrderDate": "not-a-valid-date",
+    "Items": [
+      { "ProductName": "USB-C Hub", "Quantity": 1, "UnitPrice": 30.00 }
+    ]
+  },
+  {
+    "OrderId": "ORD-1008",
+    "CustomerName": "Frank Rivera",
+    "CustomerTier": "Standard",
+    "PromoCode": "",
+    "OrderDate": "2026-12-01",
+    "Items": [
+      { "ProductName": "Broken Item", "Quantity": -2, "UnitPrice": 10.00 },
+      { "ProductName": "Laptop Stand", "Quantity": 1, "UnitPrice": 45.00 }
+    ]
+  },
+  {
+    "OrderId": "ORD-1009",
+    "CustomerName": "Grace Lee",
+    "CustomerTier": "VIP",
+    "PromoCode": "",
+    "OrderDate": "2026-12-01",
+    "Items": []
+  }
+]
