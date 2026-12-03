@@ -1,0 +1,10 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+ProcessOrders/bin/
+ProcessOrders/obj/
+ProcessOrders.Tests/bin/
+ProcessOrders.Tests/obj/
